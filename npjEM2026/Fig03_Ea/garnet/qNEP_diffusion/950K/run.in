@@ -1,0 +1,8 @@
+potential ../nep.txt
+
+ensemble    nvt_nhc 950 950 100
+time_step 2
+compute_msd 50 1000 group 0 0
+dump_thermo 100
+dump_restart 500000
+run        500000

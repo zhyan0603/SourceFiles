@@ -11,7 +11,7 @@ Welcome to my **Research Datasets**. This repository include the datasets and as
 #### 📖 Paper 1
 
 <div align="center">
-    <img src="./Oxygen_Vacancy/TOC.png" alt="TOC" width="40%" />
+    <img src="./ChemMater2024/TOC.png" alt="TOC" width="40%" />
 </div>
 
 **Title**: Impact of Lithium Nonstoichiometry on Ionic Diffusion in Tetragonal Garnet-Type Li<sub>7</sub>La<sub>3</sub>Zr<sub>2</sub>O<sub>12</sub>
@@ -20,14 +20,14 @@ Welcome to my **Research Datasets**. This repository include the datasets and as
 
 **Cite this**: *Chem. Mater.* 2024, 36, 23, 11551–11557
 
-**Dataset**: [Oxygen_Vacancy](./Oxygen_Vacancy/)
+**Dataset**: [ChemMater2024](./ChemMater2024/)
 
 ---
 
 #### 📖 Paper 2
 
 <div align="center">
-    <img src="./NEP-ZBL/TOC.png" alt="TOC" width="40%" />
+    <img src="./JCIM2026/TOC.png" alt="TOC" width="40%" />
 </div>
 
 **Title**: Improving robustness and training efficiency of machine-learned potentials by incorporating short-range empirical potentials
@@ -36,7 +36,23 @@ Welcome to my **Research Datasets**. This repository include the datasets and as
 
 **Cite this**: *J. Chem. Inf. Model.* 2026, 66, 3, 1406–1413
 
-**Dataset**: [NEP-ZBL](./NEP-ZBL/)
+**Dataset**: [JCIM2026](./JCIM2026/)
+
+---
+
+📖 Paper 3
+
+<div align="center">
+    <img src="./npjEM2026/TOC.png" alt="TOC" width="40%" />
+</div>
+
+**Title**: A perspective on training machine learning force fields for solid-state electrolyte materials
+
+**Link**: [https://doi.org/10.1038/s44456-026-00014-4](https://doi.org/10.1038/s44456-026-00014-4)
+
+**Cite this**: *npj Energy Mater.* 2026, 1, 14
+
+**Dataset**: [npjEM2026](./npjEM2026/)
 
 ---
 

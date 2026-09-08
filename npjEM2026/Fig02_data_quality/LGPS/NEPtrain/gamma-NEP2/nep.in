@@ -1,0 +1,8 @@
+type          4 Li Ge P S
+cutoff        6 5
+zbl           2
+basis_size    12 12
+l_max         4 2 1
+batch         500
+generation    100000 
+

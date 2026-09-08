@@ -1,0 +1,58 @@
+# MACE Training Configuration
+# Converted from command line arguments
+
+# Basic configuration
+name: "LGPS"
+train_file: "train.xyz"
+  #valid_fraction: 0.10
+valid_file: "valid.xyz"
+E0s: "average"
+
+# Model configuration
+model: "ScaleShiftMACE"  #"MACELES"
+  #les_arguments: "les_config.yaml"
+num_interactions: 1
+num_channels: 64
+max_L: 1
+correlation: 3
+r_max: 6.0
+
+# Training parameters
+lr: 0.005
+  #swa_lr: 0.001
+forces_weight: 1000
+energy_weight: 1000
+  #stress_weight: 10
+  #loss: "stress"
+  #compute_stress: true 
+
+# Data keys
+energy_key: "energy"
+forces_key: "forces"
+  #stress_key: "stress"
+
+# Batch configuration
+batch_size: 10
+valid_batch_size: 10
+
+# Training schedule
+max_num_epochs: 600
+  #start_swa: 2250
+scheduler_patience: 20
+patience: 40
+eval_interval: 5
+
+# Training options
+ema: true
+  #swa: true
+plot: true
+plot_frequency: 200
+error_table: "PerAtomRMSE"
+
+# System configuration
+default_dtype: "float32"
+device: "cuda"
+seed: 123
+restart_latest: true
+save_cpu: true
+enable_cueq: true

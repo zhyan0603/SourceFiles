@@ -1,0 +1,6 @@
+type          4 Li La Zr O
+cutoff        6 5
+zbl           2
+basis_size    12 12
+batch         4
+epoch         4000

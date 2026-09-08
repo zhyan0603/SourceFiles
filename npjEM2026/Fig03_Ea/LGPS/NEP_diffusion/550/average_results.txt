@@ -1,0 +1,17 @@
++------------------------------------------+
+| Average values after 50% simulation time |
+| You can change it by the following line: |
+|    start_index = int(len(time) * 0.5)    |
++------------------------------------------+
+Temperature: 550.503 K
+Pressure X: 0.003 GPa
+Pressure Y: 0.000 GPa
+Pressure Z: 0.002 GPa
+Lattice Length X: 17.631 Å
+Lattice Length Y: 17.611 Å
+Lattice Length Z: 12.737 Å
+Volume: 3951.430 Å^3
+Angle Alpha: 92.00°
+Angle Beta: 90.65°
+Angle Gamma: 90.25°
+Average lattice matrix: 17.631, 0.000, 0.000, -0.077, 17.611, 0.000, -0.144, -0.446, 12.728
