@@ -25,7 +25,21 @@ If you find this dataset useful for your research, please cite our paper as foll
 }
 ```
 
+Please note that this paper only demonstrates that the ZBL method can improve training efficiency and enhance the robustness of the force field. The NEP-ZBL framework itself was originally proposed in the following paper; if you use the NEP-ZBL framework in your work, please also cite this article:
 
+```
+@article{liu2023large,
+  title={Large-scale machine-learning molecular dynamics simulation of primary radiation damage in tungsten},
+  author={Liu, Jiahui and Byggm{\"a}star, Jesper and Fan, Zheyong and Qian, Ping and Su, Yanjing},
+  journal={Phys. Rev. B},
+  volume={108},
+  number={5},
+  pages={054312},
+  year={2023},
+  doi={10.1103/PhysRevB.108.054312},
+  publisher={APS}
+}
+```
 
 ### Contact
 
