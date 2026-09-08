@@ -1,6 +1,0 @@
-type          3 Li Y Cl
-cutoff        7.5 5
-zbl           2
-basis_size    12 12
-batch         4
-epoch         1000
