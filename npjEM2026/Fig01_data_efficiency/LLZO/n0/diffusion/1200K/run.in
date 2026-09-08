@@ -1,8 +1,0 @@
-potential ../../nep.txt
-velocity    1200
-
-ensemble    npt_mttk temp 1200 1200 aniso 0 0
-compute_msd 50 2000 group 0 0
-dump_thermo 100
-dump_restart 1000000
-run        1000000

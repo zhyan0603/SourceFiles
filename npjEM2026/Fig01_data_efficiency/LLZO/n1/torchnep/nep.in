@@ -1,9 +1,0 @@
-type          4 Li La Zr O
-cutoff        6 5
-zbl           2
-n_max         4 4
-basis_size    12 12
-l_max         4 2 1
-batch         4
-stage2        1
-epoch         250

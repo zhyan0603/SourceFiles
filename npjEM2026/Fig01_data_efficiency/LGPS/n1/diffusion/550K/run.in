@@ -1,8 +1,0 @@
-potential ../../nep.txt
-
-ensemble    npt_mttk temp 550 550 aniso 0 0
-time_step   2
-compute_msd 10 5000 group 0 0
-dump_thermo 100
-dump_restart 1000000
-run        1000000
