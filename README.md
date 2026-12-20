@@ -1,10 +1,10 @@
 <div align="center">
   <h1>🗂️ Research Datasets</h1>
   <p>Source Files and Scripts of My Published Research Papers</p>
-  <a href="mailto:yanzihan@westlake.edu.cn"> <img src="https://img.shields.io/badge/Email-yanzihan@westlake.edu.cn-blue?style=flat-square&logo=email" alt="Email"> </a> <a href="https://scholar.google.com/citations?user=NL8zhZYAAAAJ&hl=zh-CN&authuser=1"> <img src="https://img.shields.io/badge/Google_Scholar-Zihan_Yan-green?style=flat-square&logo=google-scholar" alt="Google Scholar"> </a> <a href="https://www.researchgate.net/profile/Zihan-Yan-7"> <img src="https://img.shields.io/badge/ResearchGate-Zihan_Yan-purple?style=flat-square&logo=researchgate" alt="ResearchGate"> </a> <a href="https://github.com/zhyan0603"> <img src="https://img.shields.io/badge/GitHub-zhyan0603-black?style=flat-square&logo=github" alt="GitHub"> </a> 
+  <a href="mailto:yanzihan@westlake.edu.cn"> <img src="https://img.shields.io/badge/Email-yanzihan@westlake.edu.cn-blue?style=flat-square&logo=email" alt="Email"> </a> <a href="https://scholar.google.com/citations?user=NL8zhZYAAAAJ&hl=zh-CN&authuser=1"> <img src="https://img.shields.io/badge/Google_Scholar-Zihan_Yan-green?style=flat-square&logo=google-scholar" alt="Google Scholar"> </a> <a href="https://www.researchgate.net/profile/Zihan-Yan-7"> <img src="https://img.shields.io/badge/ResearchGate-Zihan_Yan-purple?style=flat-square&logo=researchgate" alt="ResearchGate"> </a> <a href="https://github.com/zhyan0603"> <img src="https://img.shields.io/badge/GitHub-zhyan0603-black?style=flat-square&logo=github" alt="GitHub"> </a> <a href="./LICENSE"> <img src="https://img.shields.io/badge/License-MITNC--1.0-red.svg" alt="License: MITNC-1.0"> </a> 
 </div>
 
-Welcome to my **Research Datasets**. This repository include the datasets and associated materials from my published research papers. The datasets provided here are made available for the purpose of reproducibility and to support further research in the field.
+Welcome to my **Research Datasets**. This repository includes the datasets and associated materials from my published research papers. The datasets provided here are made available for the purpose of reproducibility and to support further research in the field.
 
 ### Available Research Papers:
 
@@ -40,7 +40,7 @@ Welcome to my **Research Datasets**. This repository include the datasets and as
 
 ---
 
-📖 Paper 3
+#### 📖 Paper 3
 
 <div align="center">
     <img src="./npjEM2026/TOC.png" alt="TOC" width="40%" />
@@ -61,6 +61,10 @@ Each folder contains the relevant raw data files, scripts, and any supplementary
 ## Citation
 
 If you use any of the data from this repository in your own research, please cite the appropriate paper(s).
+
+## License
+
+This repository is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE) — MIT-style permissive terms for everyone except Anthropic, PBC and its affiliates.
 
 ## Contact
 

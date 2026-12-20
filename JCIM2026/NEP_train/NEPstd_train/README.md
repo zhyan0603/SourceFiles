@@ -1,11 +1,11 @@
-See the following link for our `train.xyz` of NEPstd.
+# NEP training: NEPstd
 
-[train.xyz of NEPstd](https://github.com/zhyan0603/SourceFiles/tree/main/Oxygen_Vacancy/NEP_train)
+This folder holds the baseline **NEPstd** model together with its convergence and parity outputs.
 
-Herein, partial training hyperparameters are adjusted due to version dependencies and practical considerations to achieve higher training and simulation efficiency. 
+The training set is not duplicated here: it is the 2024-structure `train.xyz` of [`ChemMater2024/NEP_train`](../../../ChemMater2024/NEP_train).
 
+Partial training hyperparameters were adjusted relative to that work, because of NEP version and implementation differences and for training/simulation efficiency. The resulting model is `nep_std.txt`; `plt_nep_result.py` regenerates `train.png`.
 
+If you use the data here, please also cite our earlier work:
 
-If you use the data here, please refer to our previous work [*Chem. Mater.* 2024, 36, 23, 11551–11557].
-
-[Impact of Lithium Nonstoichiometry on Ionic Diffusion in Tetragonal Garnet-Type Li7La3Zr2O12 | Chemistry of Materials](https://pubs.acs.org/doi/10.1021/acs.chemmater.4c02454)
+> *Chem. Mater.* 2024, 36, 11551–11557 — [Impact of Lithium Nonstoichiometry on Ionic Diffusion in Tetragonal Garnet-Type Li₇La₃Zr₂O₁₂](https://pubs.acs.org/doi/10.1021/acs.chemmater.4c02454)

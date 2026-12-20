@@ -2,22 +2,10 @@
 
 **English version: [README.md](README.md)** · [英文版本](README.md)
 
-本仓库包含论文背后的精简版支撑/分析数据：
+本文件夹包含论文背后的精简版支撑/分析数据，共享以便复现文中报告的结果。
 
 > **Yan, Z., Tang, S. & Zhu, Y.** *A perspective on training machine learning force fields for solid-state electrolyte materials.* **npj Energy Mater.** 1, 14 (2026).
 > DOI: [https://doi.org/10.1038/s44456-026-00014-4](https://doi.org/10.1038/s44456-026-00014-4)
-
----
-
-## 联系方式
-
-如果您需要**完整原始数据**（原始轨迹、全部 DFT `OUTCAR` 文件、中间产物，或任何未包含在本文中的内容），欢迎联系我们：
-
-**严子韩（Zihan Yan）** — yanzihan@westlake.edu.cn
-
-我们乐于在合理请求的前提下分享完整数据集。
-
----
 
 ## 内容
 
@@ -36,8 +24,6 @@
 | `Fig03_Ea` | 使用 NEP / qNEP / MACE 计算的扩散活化能 Ea | ~3.9 GB | ~277 MB |
 
 *注：论文正文使用的成图（figure）未包含在本数据包中；各训练/扩散目录中保留了已渲染的 `prediction.png`、`train.png` 等图表供参考。*
-
----
 
 ## 可复现性说明与有意省略
 
@@ -59,14 +45,34 @@
 
 它们体积较大但可再生成；如需请与我们联系（见上）。
 
----
-
 ## 典型用法
 
 扩散系数与活化能可从 `msd.out` 文件配合论文所用工具重新计算。对于 GPUMD/NEP 工作流，参见 [GPUMDkit](https://github.com/zhyan0603/GPUMDkit)；例如在某个 `diffusion/` 目录中运行 `gpumdkit.sh -plt D` 即可复现各 `README.md` 中报告的扩散系数/活化能。
 
----
+## 引用
+
+若这些数据对您的研究有帮助，请引用：
+
+```bibtex
+@article{yan2026perspective,
+  title={A perspective on training machine learning force fields for solid-state electrolyte materials},
+  author={Yan, Zihan and Tang, Shengjie and Zhu, Yizhou},
+  journal={npj Energy Materials},
+  volume={1},
+  pages={14},
+  year={2026},
+  doi={10.1038/s44456-026-00014-4}
+}
+```
+
+## 联系方式
+
+如果您需要**完整原始数据**（原始轨迹、全部 DFT `OUTCAR` 文件、中间产物，或任何未包含在本文中的内容），欢迎联系我们：
+
+**严子韩（Zihan Yan）** — [yanzihan@westlake.edu.cn](mailto:yanzihan@westlake.edu.cn)
+
+我们乐于在合理请求的前提下分享完整数据集。
 
 ## 许可
 
-供科研与学术用途。若使用本数据，请引用上述论文。
+除子目录另有说明外，本数据以 [MIT + NO CLAUDE License (MITNC-1.0)](../LICENSE) 发布。
