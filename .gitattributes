@@ -1,0 +1,12 @@
+# Normalise line endings: store LF in the object database and check out LF
+# on every platform, so that clones on Windows and Linux stay identical.
+* text=auto eol=lf
+
+# Binary assets: never convert, never diff as text.
+*.png binary
+*.jpg binary
+*.ico binary
+*.pdf binary
+*.npy binary
+*.pt binary
+*.model binary
